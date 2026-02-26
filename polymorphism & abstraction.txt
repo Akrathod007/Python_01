@@ -1,0 +1,230 @@
+What is Polymorphism?
+
+The word Polymorphism comes from Greek:
+
+Poly = many
+Morph = forms
+
+Polymorphism means the ability of a single entity (method, object, operator) to take multiple forms.
+
+In Java (OOP), polymorphism allows:
+
+The same method name to perform different actions depending on the object that invokes it.
+Helps achieve flexibility, reusability, and readability in programs.
+
+Types of Polymorphism in Java
+
+Compile-time Polymorphism (Static polymorphism) :
+
+Achieved by method overloading or operator overloading (though Java does not support custom operator overloading).
+The decision of which method to call is made at compile time.
+
+class MathOperations {
+    // Method Overloading
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    double add(double a, double b) {
+        return a + b;
+    }
+
+    String add(String a, String b) {
+        return a + b;
+    }
+}
+
+public class CompileTimePoly {
+    public static void main(String[] args) {
+        MathOperations m = new MathOperations();
+        System.out.println(m.add(5, 10));        // int version
+        System.out.println(m.add(5.5, 2.3));    // double version
+        System.out.println(m.add("Hello ", "World")); // String version
+    }
+}
+
+
+Runtime Polymorphism (Dynamic polymorphism) :
+
+Achieved by method overriding.
+The decision of which method to call is made at runtime, depending on the object type (not reference type).
+Requires inheritance and upcasting (reference of parent → object of child).
+
+class Animal {
+    void sound() {
+        System.out.println("Animal makes a sound");
+    }
+}
+
+class Dog extends Animal {
+    @Override
+    void sound() {
+        System.out.println("Dog barks");
+    }
+}
+
+class Cat extends Animal {
+    @Override
+    void sound() {
+        System.out.println("Cat meows");
+    }
+}
+
+public class RuntimePoly {
+    public static void main(String[] args) {
+        Animal a; // reference of parent class
+
+        a = new Dog();  // object of child class
+        a.sound();      // Dog barks
+
+        a = new Cat();  
+        a.sound();      // Cat meows
+    }
+}
+
+
+
+
+Abstraction : 
+
+Abstraction in Java means showing only the essential details and hiding the internal implementation from the user.
+
+It helps you focus on what an object does instead of how it does it.
+
+Real-life Example:
+
+Think of a car :
+
+You just press the accelerator to increase speed.
+You don’t need to know how the engine, pistons, or fuel injection system works inside.
+This is abstraction — you interact with only the necessary parts.
+
+
+Abstraction is implemented in two main ways:
+
+Abstract Classes
+Interfaces
+
+
+1. Abstract Class
+
+An abstract class is a class that cannot be instantiated (you can’t create an object of it).
+It can have:
+
+Abstract methods (without body)
+Non-abstract methods (with body)
+You must use the abstract keyword.
+
+
+abstract class Animal {
+    abstract void sound();  // abstract method (no body)
+    
+    void sleep() {          // concrete method (has body)
+        System.out.println("Animal is sleeping...");
+    }
+}
+
+class Dog extends Animal {
+    void sound() {          // implementing abstract method
+        System.out.println("Dog barks");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Animal a = new Dog();  // upcasting
+        a.sound();             // Dog barks
+        a.sleep();             // Animal is sleeping...
+    }
+}
+
+
+Animal defines what every animal should do (sound()), but not how.
+Dog provides the how part — this is abstraction.
+
+
+
+2. Interface
+
+An interface is a fully abstract structure —
+it can contain only abstract methods (before Java 8) and default/static methods (from Java 8 onward).
+
+It defines a contract that classes must follow.
+
+
+
+interface Vehicle {
+    void start();
+}
+
+class Car implements Vehicle {
+    public void start() {
+        System.out.println("Car starts with a key");
+    }
+}
+
+class Bike implements Vehicle {
+    public void start() {
+        System.out.println("Bike starts with a button");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Vehicle v1 = new Car();
+        Vehicle v2 = new Bike();
+
+        v1.start(); // Car starts with a key
+        v2.start(); // Bike starts with a button
+    }
+}
+
+
+Vehicle only defines the method start() — no details.
+Car and Bike provide their own implementation.
+This hides the internal logic from the user — again, abstraction.
+
+
+
+Problem Statement:
+
+Create a Java program to calculate and display the salary of Full-Time and Part-Time employees using an abstract class.
+
+Requirements:
+
+Abstract Class:
+Create an abstract class named Employee that contains:
+
+Data members:
+String name
+int id
+
+An abstract method:
+
+double calculateSalary()
+
+A concrete method:
+
+void displayDetails() → to display employee name and ID.
+
+Subclass 1: FullTimeEmployee
+
+Data member:
+
+double monthlySalary
+
+Implement the calculateSalary() method to return the monthly salary.
+
+Subclass 2: PartTimeEmployee
+
+Data members:
+
+int hoursWorked
+double ratePerHour
+
+Implement the calculateSalary() method to return the product of hoursWorked * ratePerHour.
+
+Main Method:
+
+Create objects of both FullTimeEmployee and PartTimeEmployee.
+Display employee details and their calculated salaries using the abstract method implementation.

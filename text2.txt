@@ -1,0 +1,4 @@
+       Amit 12 20
+Raju 23 40
+Doremon 23 13
+Shinchan 40 24

@@ -1,0 +1,2330 @@
+What is Programming?
+Programming is the process of writing instructions that a computer can understand and execute to perform specific tasks.
+
+Why Learn Programming?
+
+To solve problems logically
+To build software, apps, games, etc.
+To automate tasks
+For better job opportunities in the tech industry
+
+What is Python?
+Python is a high-level programming language that allows us to give instructions to the computer in a simple way.
+
+High-level → Easy to read, closer to human language.
+
+Interpreted → Code runs line by line.
+
+Object-Oriented → Everything is treated as an object.
+
+Python was created by Guido van Rossum in 1991 and is maintained by the Python Software Foundation (PSF).
+
+Why Learn Python?
+
+Python is very popular because:
+
+Simple syntax → Beginner-friendly.
+
+Free and Open Source → Anyone can use it.
+
+Cross-platform → Runs on Windows, Mac, Linux.
+
+Large community → Many tutorials, forums, and help online.
+
+Wide Applications : 
+
+Web Development (Django, Flask)
+Data Science (Pandas, NumPy)
+Artificial Intelligence (TensorFlow, PyTorch)
+Game Development (Pygame)
+Automation 
+
+
+Data Types in Python : 
+
+int → Whole numbers (10, -5)
+float → Decimal numbers (3.14, 9.81)
+str → Text/String ("Hello")
+bool → True/False values
+list → Collection of items ([1, 2, 3])
+tuple → Ordered, unchangeable collection ((10, 20, 30))
+dict → Key-value pairs ({"name": "Ansh", "age": 20})
+set → unordered collection of unique elements ({1, 2, 3, 4, 5})
+
+Python Comments : 
+
+Comments can be used to explain Python code.
+Comments can be used to make the code more readable.
+Comments can be used to prevent execution when testing code.
+
+Comments starts with a #, and Python will ignore them:
+
+Example: 
+
+#This is a comment
+print("Hello, World!")
+
+Comments can be placed at the end of a line, and Python will ignore the rest of the line
+
+Example :
+
+print("Hello, World!") #This is a comment
+
+A comment does not have to be text that explains the code, it can also be used to prevent Python from executing code
+
+Example :
+#print("Hello, World!")
+print("Cheers, Mate!")
+
+
+
+Multiline Comments :
+
+Python does not really have a syntax for multiline comments.
+To add a multiline comment you could insert a # for each line
+
+Example :
+
+#This is a comment
+#written in
+#more than just one line
+print("Hello, World!")
+
+
+You can use a multiline string.
+
+Since Python will ignore string literals that are not assigned to a variable, you can add a multiline string (triple quotes) 
+in your code, and place your comment inside it.
+
+Example :
+
+'''
+This is a comment
+written in
+more than just one line
+'''
+print("Hello, World!")
+
+
+Python Indentation :
+
+Indentation refers to the spaces at the beginning of a code line.
+
+Where in other programming languages the indentation in code is for readability only, the indentation in Python is very important.
+
+Python uses indentation to indicate a block of code.
+
+
+
+Example :
+if 5 > 2:
+  print("Five is greater than two!")
+
+Python will give you an error if you skip the indentation
+
+Example:
+if 5 > 2:
+print("Five is greater than two!")
+
+
+The number of spaces is up to you as a programmer, the most common use is four, but it has to be at least one.
+
+Example:
+if 5 > 2:
+ print("Five is greater than two!") 
+if 5 > 2:
+        print("Five is greater than two!") 
+		
+
+You have to use the same number of spaces in the same block of code, otherwise Python will give you an error
+
+if 5 > 2:
+ print("Five is greater than two!")
+        print("Five is greater than two!")
+		
+		
+		
+What is a Variable in Python?
+A variable in Python is like a container (or box) that stores data values.
+Instead of remembering the data directly, you give it a name and use that name to work with the data.
+
+Think of it like a label on a jar. You can put sugar in a jar and label it as "sugar".
+If later you replace it with salt, the label "sugar" will still be on the jar, but now it contains salt.
+
+n = 10
+n = "Ram"
+Rules for Python variables:
+
+A variable name must start with a letter or the underscore character
+A variable name cannot start with a number
+A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+Variable names are case-sensitive (age, Age and AGE are three different variables)
+A variable name cannot be any of the Python keywords.
+
+Multi Words Variable Names :
+
+Camel Case : Each word, except the first, starts with a capital letter
+myVariableName = "Ansh"
+
+Pascal Case : Each word starts with a capital letter
+MyVariableName = "Ansh"
+
+Snake Case : Each word is separated by an underscore character
+my_variable_name = "Ansh"
+
+
+Python allows you to assign values to multiple variables in one line
+
+Example : a,b,c = 10,"Ansh",True
+
+And you can assign the same value to multiple variables in one line
+
+Example : x = y = z = 100
+
+
+What is Type Casting?
+Type casting (or type conversion) in Python is the process of converting one data type into another.
+
+For example:
+
+Integer → String
+String → Float
+Float → Integer
+
+Two Types of Type Casting in Python :
+
+1. Implicit Type Casting (Type Promotion) : 
+
+Done automatically by Python.
+No data loss.
+Happens when Python converts a smaller type to a larger type.
+
+x = 5      # int
+y = 2.5    # float
+
+z = x + y  # int + float → float
+print(z)   # 7.5
+print(type(z))  # <class 'float'>
+
+
+2. Explicit Type Casting :
+
+Done manually using functions.
+Possible data loss.
+
+f = 1.2
+n = int(f)
+Functions used:
+
+int() → converts to integer
+float() → converts to float
+str() → converts to string
+list() → converts to list
+mutable ->
+li = [10,20,30]
+
+tuple() → converts to tuple
+immutable
+t = (10,20,30,10)
+
+li = list(t)
+
+//t[3] = 10;
+
+t = tupel(li)
+set() → converts to set
+s = {10,20,20}
+dict() → converts to dictionary (with proper key-value structure)
+
+d = {"name":"Ansh","Age":20}
+
+What is a String in Python?
+
+A string is a sequence of characters enclosed in single quotes ('), double quotes ("), or triple quotes (''' or """).
+Strings are immutable → once created, they cannot be changed (you create a new string instead).
+
+# Single quotes
+s1 = 'Hello'
+
+# Double quotes
+s2 = "Python"
+
+# Triple quotes (used for multi-line strings)
+s3 = '''This is 
+a multi-line 
+string.'''
+
+print(s1, s2, s3)
+
+
+Accessing Characters in Strings
+
+Python uses indexing:
+Positive indexing → starts from 0.
+Negative indexing → starts from -1 (last character).
+
+
+text = "Python"
+print(text[0])   # P (first char)
+print(text[-1])  # n (last char)
+
+
+String Slicing :
+
+We can extract parts of a string using [start:end:step].
+
+text = "Programming"
+print(text[0:6])   # Progra (0 → 5)
+print(text[:6])    # Progra (same as 0:6)
+print(text[4:])    # ramming
+print(text[::2])   # Pormig (every 2nd char)
+print(text[::-1])  # gnimmargorP (reversed string)
+
+
+All String Methods in Python
+
+1) Case Conversion :
+
+| Method          | Description                                                      | Example                                   |
+| --------------- | ---------------------------------------------------------------- | ----------------------------------------- |
+| `.upper()`      | Converts string to UPPERCASE                                     | `"hello".upper()` → `"HELLO"`             |
+| `.lower()`      | Converts string to lowercase                                     | `"HELLO".lower()` → `"hello"`             |
+| `.title()`      | Capitalizes first letter of each word                            | `"hello world".title()` → `"Hello World"` |
+| `.capitalize()` | Capitalizes first character only                                 | `"python".capitalize()` → `"Python"`      |
+| `.swapcase()`   | Swaps lowercase ↔ uppercase                                      | `"PyThoN".swapcase()` → `"pYtHOn"`        |
+
+
+2) Searching & Finding :
+
+| Method             | Description                                  | Example                              |
+| ------------------ | -------------------------------------------- | ------------------------------------ |
+| `.find(sub)`       | Returns first index of substring (or `-1`)   | `"hello".find("l")` → `2`            |
+| `.rfind(sub)`      | Returns last index of substring              | `"hello".rfind("l")` → `3`           |
+| `.index(sub)`      | Like `.find()` but throws error if not found | `"hello".index("e")` → `1`           |
+| `.rindex(sub)`     | Last index, error if not found               | `"hello".rindex("l")` → `3`          |
+| `.count(sub)`      | Counts occurrences of substring              | `"banana".count("a")` → `3`          |
+| `.startswith(sub)` | Returns `True` if string starts with sub     | `"python".startswith("py")` → `True` |
+| `.endswith(sub)`   | Returns `True` if string ends with sub       | `"python".endswith("on")` → `True`   |
+
+
+3) Modification & Replacement :
+
+| Method              | Description                                    | Example                                                      |
+| ------------------- | ---------------------------------------------- | ------------------------------------------------------------ |
+| `.strip()`          | Removes spaces (or given chars) from both ends | `" hello ".strip()` → `"hello"`                              |
+| `.lstrip()`         | Removes from left side                         | `" hello ".lstrip()` → `"hello "`                            |
+| `.rstrip()`         | Removes from right side                        | `" hello ".rstrip()` → `" hello"`                            |
+| `.replace(old,new)` | Replaces substring                             | `"hello world".replace("world","Python")` → `"hello Python"` |
+
+
+4) Splitting & Joining :
+
+| Method            | Description                          | Example                                    |
+| ----------------- | ------------------------------------ | ------------------------------------------ |
+| `.split()`        | Splits into list (default by spaces) | `"a b c".split()` → `['a','b','c']`        |
+| `.split(sep)`     | Split by custom separator            | `"a-b-c".split("-")` → `['a','b','c']`     |
+| `.rsplit(sep,n)`  | Split from right                     | `"a-b-c".rsplit("-",1)` → `['a-b','c']`    |
+| `.splitlines()`   | Splits string by line breaks         | `"a\nb\nc".splitlines()` → `['a','b','c']` |
+| `.join(iterable)` | Joins list into string               | `"-".join(['a','b','c'])` → `"a-b-c"`      |
+
+
+5) Checking Content :
+
+| Method            | Description                                       | Example                            |
+| ----------------- | ------------------------------------------------- | ---------------------------------- |
+| `.isalnum()`      | True if only letters + numbers                    | `"abc123".isalnum()` → `True`      |
+| `.isalpha()`      | True if only letters                              | `"hello".isalpha()` → `True`       |
+| `.isdigit()`      | True if only digits                               | `"123".isdigit()` → `True`         |
+| `.isdecimal()`    | True if only decimals                             | `"123".isdecimal()` → `True`       |
+| `.isnumeric()`    | True if numeric (includes fractions, Roman, etc.) | `"⅔".isnumeric()` → `True`         |
+| `.isidentifier()` | True if valid Python identifier                   | `"var1".isidentifier()` → `True`   |
+| `.isspace()`      | True if only whitespace                           | `"   ".isspace()` → `True`         |
+| `.islower()`      | True if all lowercase                             | `"hello".islower()` → `True`       |
+| `.isupper()`      | True if all uppercase                             | `"HELLO".isupper()` → `True`       |
+| `.istitle()`      | True if Title Case                                | `"Hello World".istitle()` → `True` |
+
+
+6) Alignment & Formatting :
+
+| Method                | Description             | Example                                     |
+| --------------------- | ----------------------- | ------------------------------------------- |
+| `.center(width,fill)` | Centers string          | `"hi".center(6,"-")` → `"--hi--"`           |
+| `.ljust(width,fill)`  | Left-align              | `"hi".ljust(6,"-")` → `"hi----"`            |
+| `.rjust(width,fill)`  | Right-align             | `"hi".rjust(6,"-")` → `"----hi"`            |
+| `.zfill(width)`       | Pads with zeros         | `"42".zfill(5)` → `"00042"`                 |
+| `.format()`           | String formatting       | `"My name is {}".format("Ansh")`            |
+| `.format_map(dict)`   | Format using dictionary | `"Name:{name}".format_map({"name":"Ansh"})` |
+
+
+
+String Length : It gives length of string
+
+s = "Hello Python"
+print(len(s))  # 12
+
+
+String Formatting :
+
+1. f-strings 
+
+name = "Ansh"
+age = 21
+print(f"My name is {name} and I am {age} years old.")
+
+2. .format()
+
+print("My name is {} and I am {} years old.".format(name, age))
+
+3. % operator
+
+print("My name is %s and I am %d years old." % (name, age))
+
+
+Escape Characters : 
+
+\n → New line
+\t → Tab space
+\' → Single quote
+\" → Double quote
+\\ → Backslash
+\ooo → Octal value
+\xhh → Hex value
+
+	  
+	  8|65
+	  8|8 - 1
+	   |1 - 0
+	8| 82
+    8| 10 -> 2
+	 | 1 -> 2
+	 
+	 
+	 16|66
+	   |4 -> 2
+	   
+	   16|90
+		 |5 -> 10
+		 
+		 5A
+	   
+What are Operators?
+
+Operators are special symbols in Python that perform operations on variables and values (operands).
+
+Types of Operators in Python
+
+1) Arithmetic Operators : Used for basic math operations.
+
+| Operator | Meaning                            | Example  | Result |
+| -------- | ---------------------------------- | -------- | ------ |
+| `+`      | Addition                           | `5 + 3`  | `8`    |
+| `-`      | Subtraction                        | `5 - 3`  | `2`    |
+| `*`      | Multiplication                     | `5 * 3`  | `15`   |
+| `/`      | Division (float)                   | `5 / 2`  | `2.5`  |
+| `//`     | Floor Division (integer part only) | `5 // 2` | `2`    |
+| `%`      | Modulus (remainder)                | `5 % 2`  | `1`    |
+| `**`     | Exponent (power)                   | `2 ** 3` | `8`    |
+
+2) Relational (Comparison) Operators : Used to compare values. Returns True or False.
+
+| Operator | Meaning                  | Example  | Result  |
+| -------- | ------------------------ | -------- | ------- |
+| `==`     | Equal to                 | `5 == 5` | `True`  |
+| `!=`     | Not equal to             | `5 != 3` | `True`  |
+| `>`      | Greater than             | `5 > 3`  | `True`  |
+| `<`      | Less than                | `5 < 3`  | `False` |
+| `>=`     | Greater than or equal to | `5 >= 5` | `True`  |
+| `<=`     | Less than or equal to    | `3 <= 5` | `True`  |
+
+3) Logical Operators : Used to combine conditional statements.
+
+| Operator | Meaning                          | Example              | Result  |
+| -------- | -------------------------------- | -------------------- | ------- |
+| `and`    | True if **both** are true        | `(5 > 2 and 5 < 10)` | `True`  |
+| `or`     | True if **at least one** is true | `(5 > 10 or 5 > 2)`  | `True`  |
+| `not`    | Reverses result                  | `not(5 > 2)`         | `False` |
+
+4) Assignment Operators : Used to assign values to variables (can combine with arithmetic).
+
+| Operator | Meaning                 | Example   | Equivalent   |
+| -------- | ----------------------- | --------- | ------------ |
+| `=`      | Assign                  | `x = 5`   | `x = 5`      |
+| `+=`     | Add and assign          | `x += 3`  | `x = x + 3`  |
+| `-=`     | Subtract and assign     | `x -= 3`  | `x = x - 3`  |
+| `*=`     | Multiply and assign     | `x *= 3`  | `x = x * 3`  |
+| `/=`     | Divide and assign       | `x /= 3`  | `x = x / 3`  |
+| `//=`    | Floor divide and assign | `x //= 3` | `x = x // 3` |
+| `%=`     | Modulus and assign      | `x %= 3`  | `x = x % 3`  |
+| `**=`    | Exponent and assign     | `x **= 2` | `x = x ** 2` |
+
+5) Bitwise Operators : Used for bit-level operations.
+
+| Operator | Meaning     | Example (a=5, b=3) | Result                     |                             
+| -------- | ----------- | ------------------ | -------------------------- | 
+| `&`      | AND         | `5 & 3`            | `1` (`0101 & 0011 = 0001`) |                             
+| `|`      | `\`         | `5 | 3`            | `7` (`0101 | 0011 = 0111`) |
+| `^`      | XOR         | `5 ^ 3`            | `6` (`0101 ^ 0011 = 0110`) |                             
+| `~`      | NOT         | `~5`               | `-6` (inverts bits)        |                             
+| `<<`     | Left shift  | `5 << 1`           | `10` (`0101 → 1010`)       |                             
+| `>>`     | Right shift | `5 >> 1`           | `2` (`0101 → 0010`)        |                             
+
+
+5 -> 0101
+3 -> 0011
+---------
+	 0001(AND)
+	 0111(OR)
+	 0110(XOR)
+	 
+5 -> 0101
+  -> 1010
+  
+  00000001 -> positive
+  10000000 -> Negative  
+  -> 0101
+  -> 0001
+  ---------
+     0110 -> 6
+	 
+	7 -> 0111
+	  -> 1000
+	     111
+	  -> 0111
+	  ->    1
+	  --------
+		 1000
+6) Identity Operators : Used to compare memory location.
+
+| Operator | Meaning                      | Example      |
+| -------- | ---------------------------- | ------------ |
+| `is`     | True if objects are same     | `x is y`     |
+| `is not` | True if objects are not same | `x is not y` |
+
+a = [1, 2, 3]
+b = a
+c = [1, 2, 3]
+
+print(a is b)     # True (same object in memory)
+print(a is c)     # False (different objects)
+
+7) Membership Operators : Used to check if a value exists inside a sequence (list, string, tuple, etc.).
+
+| Operator | Meaning                        | Example                       |
+| -------- | ------------------------------ | ----------------------------- |
+| `in`     | True if element exists         | `"a" in "apple"` → `True`     |
+| `not in` | True if element does not exist | `"x" not in "apple"` → `True` |
+
+
+if...else...  in Python :
+
+if…else is used for decision-making — it lets the program choose between different actions depending on conditions.
+
+Syntax :
+
+if condition:
+    # execute if condition is True
+else:
+    # execute if condition is False
+
+
+1) only if : If the condition is False, nothing happens.
+
+no = 35
+
+if no > 30:
+    print("It's positive")
+
+2) if ... else :
+
+age = 18
+
+if age >= 18:
+    print("You are eligible to vote.")  
+else:
+    print("You are not eligible to vote.")  
+	
+	
+3) if .. elif .. else :
+
+marks = 75
+
+if marks >= 90:
+    print("Grade: A")
+elif marks >= 75:
+    print("Grade: B")
+elif marks >= 50:
+    print("Grade: C")
+else:
+    print("Grade: Fail")
+
+
+4) nested if : if inside another if
+
+num = 15
+
+if num > 0:
+    if num % 2 == 0:
+        print("Positive Even Number")
+    else:
+        print("Positive Odd Number")
+else:
+    print("Number is Zero or Negative")
+
+5) Short-Hand (One-line if…else) :
+
+x = 10
+y = 20
+
+result = "x is greater" if x > y else "y is greater"
+print(result)
+
+You can also have multiple else statements on the same line
+
+a = 10
+b = 10
+print("A") if a > b else print("=") if a == b else print("B")
+
+
+6) if else using AND logical operator :
+
+a = 40
+b = 30
+c = 50
+if a > b and c > a:
+  print("Both conditions are True")
+  
+7) if else using OR logical operator :
+
+a = 200
+b = 33
+c = 500
+if a > b or a > c:
+  print("At least one of the conditions is True")
+  
+8) if else using NOT logical operator :
+
+a = 33
+b = 44
+if not a > b:
+  print("a is NOT greater than b")
+  
+  
+9) pass in Python : The pass statement is a null operation — it does nothing when executed.
+It is mainly used as a placeholder where code will be written later, or where Python expects a statement but 
+you don’t want to write anything yet.
+
+x = 10
+
+if x > 5:
+    pass  # do nothing for now
+else:
+    print("x is small")
+
+
+10) match Statement in Python :
+
+Introduced in Python 3.10.
+Works like a switch-case in other languages (C, Java, etc.).
+It’s called Structural Pattern Matching.
+
+Syntax :
+
+match variable:
+    case pattern1:
+        # code block
+    case pattern2:
+        # code block
+    case _:
+        # default block (like "else")
+
+
+match variable: → checks the value of the variable.
+case → compares with possible values (patterns).
+_ → wildcard (matches anything → default).
+
+
+Multiple Patterns in One Case :
+
+month = 5
+
+match month:
+    case 1 | 3 | 5 | 7 | 8 | 10 | 12:
+        print("31 days")
+    case 4 | 6 | 9 | 11:
+        print("30 days")
+    case 2:
+        print("28 or 29 days")
+    case _:
+        print("Invalid month")
+
+
+If Statements as Guards in match : You can add if statements in the case evaluation as an extra condition-check
+
+Example : 
+
+num = 12
+
+match num:
+    case n if n % 2 == 0:
+        print(f"{n} is Even")
+    case n if n % 2 != 0:
+        print(f"{n} is Odd")
+		
+		
+Loops in Python :
+
+Loops are used to repeat a block of code multiple times. There are mainly two types of loops.
+
+1. for Loop : Used when you know how many times you want to repeat something (fixed iterations).
+
+It iterates over sequences like a list, string, tuple, dictionary, or range.
+
+Syntax :
+
+for variable in sequence:
+    # code to execute
+
+
+Using range() : 
+
+for i in range(1, 6):
+    print(i)
+
+
+Start to End :
+
+for i in range(2, 8):
+    print(i)
+
+With Step :
+
+for i in range(1, 10, 2):
+    print(i)
+
+# 1 3 5 7
+
+Reverse Loop : 
+
+for i in range(10, 0, -1):
+    print(i)
+	
+	
+2. while Loop : A while loop runs as long as a condition is true.
+
+Syntax :
+
+while condition:
+    # code to execute
+
+
+Example :
+
+count = 1
+while count <= 5:
+    print(count)
+    count += 1
+
+
+
+Loop Control Statements : These are used to control the flow inside loops.
+
+1. break → Stops the loop immediately
+
+for i in range(1, 10):
+    if i == 5:
+        break
+    print(i)
+
+2. continue → Skips the current iteration
+
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+
+3. pass → Placeholder (does nothing)
+
+for i in range(5):
+    pass   # Used to avoid syntax errors
+print("Loop executed")
+
+
+
+else with Loops : The else block runs only if the loop is not stopped by break.
+
+Example with for:
+
+for i in range(3):
+    print(i)
+else:
+    print("Loop finished")
+
+
+Example with while:
+
+i = 1
+while i <= 3:
+    print(i)
+    i += 1
+else:
+    print("While loop ended")
+
+
+
+Looping Through a String :
+
+Example :
+
+for letter in "Python":
+    print(letter)
+
+
+
+Nested Loops (Loop inside a loop)
+
+Example :
+
+for i in range(1, 4): # i = 1
+    for j in range(1, 3): #j = 1 2
+        print(f"i={i}, j={j}")
+
+Common Mistakes to Avoid
+
+Forgetting to update variable in while loop → infinite loop
+Wrong indentation → errors
+Writing range(5, 1) without step → no output
+
+
+end in python : 
+
+The end parameter is used inside the print() function to control what comes after the printed output.
+You mainly use end in situations where you don’t want the next output on a new line.
+
+Default Behavior :
+
+print("Hello")
+print("World")
+
+Output :
+
+Hello
+World
+
+This happens because the default value of end is: 
+
+end = "\n"   # newline
+
+
+Using end to change the behavior :
+
+1. Print on the same line :
+
+print("Hello", end=" ")
+print("World")
+
+Output :
+Hello World
+
+
+2. No space or newline at all :
+
+print("A", end="")
+print("B", end="")
+print("C")
+
+Output :
+ABC
+
+
+3. Custom separators :
+
+for i in range(1, 6):
+    print(i, end=" ")
+
+Output : 1 2 3 4 5
+
+
+4. Use other characters :
+
+print("Hello", end=" 😊\n")
+print("Bye")
+
+Output :
+Hello 😊
+Bye
+
+1) Find the Sum and Average of List Elements
+
+numbers = [5, 10, 15, 20, 25]
+total = 0
+
+for n in numbers:
+    total += n 
+
+avg = total / len(numbers)
+
+print("Sum:", total)
+print("Average:", avg)
+
+2) Find the Maximum and Minimum Number
+
+nums = [12, 45, 23, 67, 34]
+max_val = nums[0]
+min_val = nums[0]
+
+for n in nums:
+    if n > max_val:
+        max_val = n
+    if n < min_val:
+        min_val = n
+
+print("Maximum:", max_val)
+print("Minimum:", min_val)
+
+3) Reverse a List Without Using reverse()
+
+lst = [10, 20, 30, 40, 50]
+rev = []
+
+for i in range(len(lst)-1, -1, -1): 
+    rev.append(lst[i])
+
+print("Reversed List:", rev)
+
+4) Find Even and Odd Numbers from a List
+
+nums = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+even = []
+odd = []
+
+for n in nums:
+    if n % 2 == 0:
+        even.append(n)
+    else:
+        odd.append(n)
+
+print("Even Numbers:", even)
+print("Odd Numbers:", odd)
+
+5) Remove Duplicates from a List
+
+nums = [1, 2, 2, 3, 4, 4, 5]
+unique = []
+
+for n in nums:
+    if n not in unique:
+        unique.append(n)
+
+print("Without Duplicates:", unique)
+
+6) Find Common Elements Between Two Lists
+
+list1 = [1, 2, 3, 4, 5]
+list2 = [4, 5, 6, 7, 8]
+common = []
+
+for i in list1:
+    if i in list2:
+        common.append(i)
+
+print("Common Elements:", common)
+
+7) Flatten a Nested List
+
+nested = [[1, 2], [3, 4], [5, 6]]
+flat = []
+
+for sublist in nested:
+    for item in sublist:
+        flat.append(item)
+
+print("Flattened List:", flat)
+
+8) Remove All Even Numbers from a List
+
+nums = [10, 15, 20, 25, 30, 35]
+result = []
+
+for n in nums:
+    if n % 2 != 0:
+        result.append(n)
+
+print("After Removing Even:", result)
+
+9) Find All Elements Greater Than a Given Value
+
+nums = [5, 10, 15, 20, 25, 30]
+limit = 15
+greater = []
+
+for n in nums:
+    if n > limit:
+        greater.append(n)
+
+print("Numbers greater than", limit, ":", greater)
+
+10) Find Elements Present in One List but Not in the Other
+
+list1 = [1, 2, 3, 4]
+list2 = [3, 4, 5, 6]
+diff = []
+
+for i in list1:
+    if i not in list2:
+        diff.append(i)
+for j in list2:
+    if j not in list1:
+        diff.append(j)
+
+print("Unique Elements:", diff)
+
+11) Sort a List in Ascending Order
+
+nums = [5, 2, 9, 1, 7]
+
+for i in range(len(nums)):
+    for j in range(i + 1, len(nums)):
+        if nums[i] > nums[j]:
+            nums[i], nums[j] = nums[j], nums[i]  # swap
+
+print("Sorted List:", nums)
+
+12) Check if a List is a Palindrome
+
+lst = [1, 2, 3, 2, 1]
+rev = []
+
+for i in range(len(lst) - 1, -1, -1):
+    rev.append(lst[i])
+
+if lst == rev:
+    print("Palindrome List")
+else:
+    print("Not a Palindrome")
+
+13) Find All Unique Elements in a List
+
+nums = [1, 2, 2, 3, 4, 4, 5]
+unique = []
+
+for n in nums:
+    if nums.count(n) == 1:
+        unique.append(n)
+
+print("Unique Elements:", unique)
+
+14) Move All Zeros to the End
+
+nums = [0, 1, 0, 2, 3, 0, 4]
+result = []
+
+for n in nums:
+    if n != 0:
+        result.append(n)
+
+# count zeros
+zeros = nums.count(0)
+for _ in range(zeros):
+    result.append(0)
+
+print("After Moving Zeros:", result)
+
+
+What is a Tuple in Python?
+
+A tuple is an ordered, immutable (unchangeable) collection of items in Python.
+It can store multiple values of different data types — integers, strings, floats, etc.
+
+Tuple Syntax :
+
+A tuple is created by placing items inside parentheses (), separated by commas.
+
+Example :
+
+# Example of a tuple
+my_tuple = (10, 20, 30)
+print(my_tuple)
+
+
+Key Characteristics :
+
+| Property                         | Description                                              |
+| -------------------------------- | -------------------------------------------------------- |
+|   Ordered                        | The items have a fixed order (can be accessed by index). |
+|   Immutable                      | You cannot change, add, or remove items after creation.  |
+|   Allows Duplicates              | Tuples can contain duplicate values.                     |
+|   Can contain mixed data types   | e.g.,  (1, "Hello", 3.5, True)                           |
+
+
+1. Creating Tuples :
+
+# Empty tuple
+t1 = ()
+
+# Tuple with integers
+t2 = (1, 2, 3, 4)
+
+# Mixed data types
+t3 = (10, "Ram", 8.5, True)
+
+# Tuple without parentheses (tuple packing)
+t4 = 1, 2, 3, 4
+
+
+2. Accessing Elements :
+
+t = (10, 20, 30, 40)
+print(t[0])  # First element
+print(t[-1]) # Last element
+
+
+3. Slicing Tuples :
+
+t = (10, 20, 30, 40, 50)
+print(t[1:4])  # From index 1 to 3
+print(t[:3])   # First 3 elements
+print(t[-3:])  # Last 3 elements
+
+
+4. Tuple with One Element :
+
+To create a tuple with a single value, add a comma after it:
+
+t = (10,)
+print(type(t))  # <class 'tuple'>
+
+
+Without the comma :
+
+t = (10)
+print(type(t))  # <class 'int'>
+
+
+Tuple Operations :
+
+1. Concatenation
+
+Example :
+
+t1 = (1, 2, 3)
+t2 = (4, 5)
+result = t1 + t2
+print(result)
+# Output: (1, 2, 3, 4, 5)
+
+
+2. Repetition
+
+Example :
+
+t = (10, 20)
+print(t * 3)
+# Output: (10, 20, 10, 20, 10, 20)
+
+
+3. Membership Test
+
+Example :
+
+t = (1, 2, 3, 4)
+print(2 in t)      # True
+print(5 not in t)  # True
+
+
+Tuple Functions :
+
+| Function   | Description                   | Example                | Output  |
+| ---------- | ----------------------------- | ---------------------- | ------- |
+|  len()     | Returns number of items       |  len((1,2,3))          | 3       |
+|  max()     | Returns largest item          |  max((2,8,1))          | 8       |
+|  min()     | Returns smallest item         |  min((2,8,1))          | 1       |
+|  sum()     | Sum of all numbers            |  sum((1,2,3))          | 6       |
+|  tuple()   | Converts list/string to tuple |  tuple([1,2,3])        | (1,2,3) |
+|  count(x)  | Count occurrences             |  (1,2,2,3).count(2)    | 2       |
+|  index(x)  | Find first index of element   |  (10,20,30).index(20)  | 1       |
+
+ 
+Tuple Packing and Unpacking :
+
+Packing:
+
+t = 1, "Ram", 8.5
+print(t)
+
+Unpacking:
+
+a, b, c = t
+print(a)  # 1
+print(b)  # Ram
+print(c)  # 8.5
+
+
+Dictionary in Python
+
+A dictionary in Python is a collection of data in key–value pairs.
+It is written using curly braces { }, and each item has:
+
+key : value
+
+Example :
+
+student = {
+    "name": "Ansh",
+    "age": 21,
+    "course": "Computer Engineering"
+}
+
+Important Features of Dictionary
+
+1. Keys are unique : Two keys cannot have the same value.
+
+2. Mutable : You can add, delete, update items anytime.
+
+3. Keys must be immutable :
+
+Keys can be:
+
+string
+number
+tuple
+
+Keys cannot be:
+
+list
+dictionary
+set
+
+
+How to Create a Dictionary
+
+Method 1: Using { }
+
+person = {"name": "Ram", "age": 20}
+
+
+Method 2: Using dict()
+
+info = dict(name="Raju", age=22)
+
+
+Accessing Dictionary Elements :
+
+1. Using key : student["name"]
+
+2. Using .get() : student.get("name")
+
+
+If key does not exist:
+
+[] → error
+.get() → returns None
+
+
+Deleting Items :
+
+1. del : del student["age"]
+
+2. .pop(key) : Returns removed value.
+student.pop("course")
+
+3. .popitem() : Removes last inserted item.
+student.popitem()
+
+4. .clear() : Clears all items.
+student.clear()
+
+
+
+Looping Through a Dictionary :
+
+1. Loop over keys :
+
+for key in student:
+    print(key)
+
+
+2. Loop over values :
+
+for value in student.values():
+    print(value)
+
+
+3. Loop over key–value pairs :
+
+for k, v in student.items():
+    print(k, ":", v)
+
+
+Methods :
+
+1. dict.get(key, default) :
+
+Used to get the value of a key.
+If key does NOT exist → returns None or the given default value.
+
+Example : 
+
+student = {"name": "Raju", "age": 21}
+print(student.get("name"))
+print(student.get("city", "Not Found"))
+
+
+2. dict.keys() : Returns all keys in the dictionary.
+
+student = {"name": "Raju", "age": 21}
+print(student.keys())
+
+
+3. dict.values() : Returns all values.
+
+student = {"name": "Raju", "age": 21}
+print(student.values())
+
+
+4. dict.items() : Returns key–value pairs as tuples.
+
+student = {"name": "Raju", "age": 21}
+print(student.items())
+
+
+5. dict.update(other_dict) : Adds new keys or updates existing keys.
+
+student = {"name": "Raju", "age": 21}
+student.update({"age": 22, "city": "Surat"})
+print(student)
+
+
+6. dict.pop(key, default) : Removes the given key and returns its value.
+
+student = {"name": "Raju", "age": 21}
+print(student.pop("age"))
+print(student)
+
+
+7. dict.popitem() :
+
+Removes the last inserted (key, value) pair.
+Useful for stack-like operations.
+
+student = {"name": "Raju", "age": 21}
+student.popitem()
+print(student)
+
+
+8. dict.clear() : Removes ALL items (dictionary becomes empty).
+
+student = {"name": "Raju", "age": 21}
+student.clear()
+print(student)
+
+
+9. dict.copy() : Returns a shallow copy of the dictionary.
+
+student = {"name": "Raju", "age": 21}
+new_student = student.copy()
+print(new_student)
+
+
+10. dict.fromkeys(keys, value) : Creates a new dictionary with all keys having the same value.
+
+keys = ["math", "science", "english"]
+marks = dict.fromkeys(keys, 0)
+print(marks)
+
+
+11. dict.setdefault(key, default) :
+
+Returns value of key.
+If key does not exist, it adds it with default value.
+
+student = {"name": "Raju"}
+print(student.setdefault("age", 20))
+print(student)
+
+12. len(dict) : Returns number of key–value pairs.
+
+student = {"name": "Ansh", "age": 21}
+print(len(student))
+
+
+
+What is Recursion?
+
+Recursion is a programming technique where a function calls itself to solve a problem.
+
+Instead of solving the whole problem at once, recursion:
+
+-> Breaks the problem into smaller sub-problems
+-> Solves the smallest problem first
+-> Builds the solution step by step while returning back
+
+
+Key Concepts of Recursion :
+Every recursive solution has two mandatory parts:
+
+1. Base Case (Stopping Condition) :
+
+The condition where the function stops calling itself
+Prevents infinite recursion
+
+2. Recursive Case :
+
+The part where the function calls itself
+Moves the problem closer to the base case
+
+
+Real-World Analogy 3: Climbing Down Stairs
+-> Imagine you are on step 5 and want to reach step 0.
+
+Rule:
+
+To reach step n, first reach step n-1
+
+Steps:
+
+Step 5 → Step 4 → Step 3 → Step 2 → Step 1 → Step 0 (STOP)
+
+Explanation :
+
+Each step down = recursive call
+Step 0 = base case
+
+
+How Recursion Works Internally (Call Stack)
+
+-> When a function calls itself:
+
+Each call is stored in memory (stack)
+Base case is reached
+Functions return one by one (stack unwinding)
+
+
+
+|    		|
+|           |
+|    |
+|   |
+|   |
+______________
+
+Example :
+
+fact(3)
+ → fact(2)
+   → fact(1)
+     → return 1
+   → return 2
+ → return 6
+
+
+What Happens If Base Case Is Missing?
+
+Function keeps calling itself
+Memory fills up
+StackOverflowError
+
+
+Problem : Find factorial of a number
+
+5! = 5 × 4 × 3 × 2 × 1
+
+Python Code :
+
+def factorial(n):
+    if n == 1:        # Base case
+        return 1
+    return n * factorial(n - 1)   # Recursive call
+
+print(factorial(5))
+
+
+Dry Run (Execution Flow) :
+
+factorial(5)
+→ 5 * factorial(4)
+→ 4 * factorial(3)
+→ 3 * factorial(2)
+→ 2 * factorial(1)
+→ return 1
+
+Returning back:
+→ 2 * 1 = 2
+→ 3 * 2 = 6
+→ 4 * 6 = 24
+→ 5 * 24 = 120
+
+
+Recursion vs Loop (Python) :
+
+| Feature     | Recursion | Loop   |
+| ----------- | --------- | ------ |
+| Readability | High      | Medium |
+| Speed       | Slower    | Faster |
+| Memory      | More      | Less   |
+
+
+Diagram 1: Factorial Recursion (Python) :
+
+def fact(n):
+    if n == 1:
+        return 1
+    return n * fact(n-1)
+
+fact(4)
+
+
+Call Stack Diagram (Going Down) :
+
+fact(4)
+ └── 4 * fact(3)
+        └── 3 * fact(2)
+               └── 2 * fact(1)
+                      └── return 1   ← Base Case
+
+
+Stack Unwinding (Returning Back) :
+
+fact(1) → 1
+fact(2) → 2 * 1 = 2
+fact(3) → 3 * 2 = 6
+fact(4) → 4 * 6 = 24
+
+Final Output: 24
+
+
+Diagram 2: Sum of Numbers (1 to n) :
+
+def sum_n(n):
+    if n == 0:
+        return 0
+    return n + sum_n(n-1)
+
+sum_n(4)
+
+
+Recursive Calls :
+
+sum_n(4)
+ └── 4 + sum_n(3)
+        └── 3 + sum_n(2)
+               └── 2 + sum_n(1)
+                      └── 1 + sum_n(0)
+                             └── return 0
+
+
+Return Flow :
+
+sum_n(0) → 0
+sum_n(1) → 1
+sum_n(2) → 3
+sum_n(3) → 6
+sum_n(4) → 10
+
+
+
+Diagram 4: Fibonacci Tree (Very Important) :
+
+def fib(n):
+    if n <= 1:
+        return n
+    return fib(n-1) + fib(n-2)
+
+fib(4)
+
+0 1 1 2 3
+Recursive Tree Diagram :
+
+                fib(4)
+               /      \
+          fib(3)      fib(2)
+          /    \       /   \
+     fib(2)  fib(1) fib(1) fib(0)
+      /   \
+ fib(1)  fib(0)
+
+
+Base Case Returns :
+
+fib(1) → 1
+fib(0) → 0
+
+
+Why Fibonacci is slow?
+-> Same values computed multiple times
+
+
+Global and Local Variables in Python :
+
+What is a Variable?
+
+A variable is a name used to store data in memory.
+
+Python variables are mainly classified as:
+
+1. Local variables
+2. Global variables
+
+
+1. Local Variable
+
+Definition:
+A local variable is declared inside a function and is accessible only within that function.
+
+Scope : 
+
+Exists only during function execution
+Destroyed after function ends
+Cannot be accessed outside the function
+
+
+Example: Local Variable
+
+def show():
+    x = 10      # Local variable
+    print(x)
+
+show()
+# print(x)   Error
+
+
+Scope Diagram (Local Variable) :
+
+
+Global Scope
+┌───────────────────┐
+│                   │
+│  def show():      │
+│    x = 10         │  ← Local to show()
+│    print(x)       │
+│                   │
+└───────────────────┘
+
+
+2. Global Variable :
+
+Definition :
+A global variable is declared outside all functions and can be accessed anywhere in the program.
+
+Example: Global Variable
+
+x = 20    # Global variable
+
+def show():
+    print(x)
+
+show()
+print(x)
+
+
+Scope Diagram (Global Variable) :
+
+Global Scope
+┌───────────────────┐
+│ x = 20            │ ← Global
+│                   │
+│ def show():       │
+│   print(x)        │ ← Can access
+│                   │
+└───────────────────┘
+
+
+
+Important Rule :
+
+If a variable is assigned inside a function, Python treats it as LOCAL by default.
+
+
+x = 10
+
+def change():
+    x = x + 5   # Error
+    print(x)
+
+change()
+
+
+UnboundLocalError: local variable 'x' referenced before assignment
+
+Reason:
+
+Python thinks x is local
+But local x has no value yet
+
+
+global Keyword :
+
+Purpose : Used to modify a global variable inside a function.
+
+
+Example Using global :
+
+x = 10
+
+def change():
+    global x
+    x = x + 5
+    print(x)
+
+change()
+print(x)
+
+
+Diagram (global keyword) :
+
+Global Scope
+┌────────────────────┐
+│ x = 10             │
+│                    │
+│ def change():      │
+│   global x         │ ← Refers to global x
+│   x = x + 5        │
+└────────────────────┘
+
+
+Local and Global with Same Name :
+
+x = 100
+
+def demo():
+    x = 50     # Local variable
+    print(x)
+
+demo()
+print(x)
+
+
+
+What is a First-Class Function?
+
+In Python, functions are first-class objects.
+
+This means a function can be:
+1️. Assigned to a variable
+2️. Passed as an argument to another function
+3️. Returned from a function
+4️. Stored in data structures (list, dict, etc.)
+
+
+If a language supports all these, it has first-class functions.
+
+A first-class function is a function that can be treated like any other variable, such as being 
+assigned to variables, passed as arguments, and returned from other functions.
+
+
+Feature 1: Assign Function to Variable
+
+def greet():
+    print("Hello")
+
+x = greet      # No ()
+x()
+
+
+Feature 2: Pass Function as Argument
+
+def greet():
+    print("Hello")
+
+def call_func(func):
+    func()
+
+call_func(greet)
+
+
+Feature 3: Return Function from Function
+
+def outer():
+    def inner():
+        print("Inner function")
+    return inner
+
+f = outer()
+f()
+
+
+Feature 4: Store Function in Data Structure
+
+def add(a, b):
+    return a + b
+
+def sub(a, b):
+    return a - b
+
+ops = [add, sub]
+
+print(ops[0](10, 5))
+print(ops[1](10, 5))
+
+
+x = [1,2,3,4,5]
+
+print(x[0])
+
+
+What is a Nested Function?
+
+A nested function is a function defined inside another function.
+
+Basic Syntax :
+
+def outer():
+    # outer function code
+
+    def inner():
+        # inner function code
+
+    inner()   # calling inner function
+
+
+Example :
+
+def outer():
+    print("Outer function")
+
+    def inner():
+        print("Inner function")
+
+    inner()
+
+outer()
+
+
+Example : Accessing Outer Function Variable
+
+def outer():
+    x = 10
+
+    def inner():
+        print(x)
+
+    inner()
+
+outer()
+
+
+
+nonlocal Keyword (For Nested Functions)
+
+Used when:
+
+Variable is not global
+Variable is in outer function
+Want to modify it inside inner function
+
+
+def outer():
+    x = 10
+
+    def inner():
+        nonlocal x
+        x = x + 5
+        print("Inner:", x)
+
+    inner()
+    print("Outer:", x)
+
+outer()
+
+
+What is Comprehension in Python?
+
+Comprehension is a short and easy way to create collections like:
+
+List
+Set
+Dictionary
+
+1) List Comprehension
+
+Normal :
+
+squares = []
+for i in range(1, 6):
+    squares.append(i * i)
+
+print(squares)
+
+
+Using List Comprehension :
+
+squares = [i * i for i in range(1, 6)]
+print(squares)
+
+
+List Comprehension with if
+
+even = [i for i in range(1, 11) if i % 2 == 0]
+print(even)
+
+
+100 -> Total = 200
+
+
+≤100 units → ₹2/unit
+101–200 units → ₹3/unit
+200 units → ₹5/unit
+
+
+101 -> 100 * 2 + 1 * 3
+
+201 -> 100 * 2 
+
+2) Set Comprehension
+
+nums = {i * i for i in range(1, 6)}
+print(nums)
+
+
+3) Dictionary Comprehension
+
+square_dict = {i: i*i for i in range(1, 6)}
+print(square_dict)
+
+
+4) Dictionary with condition (even numbers) :
+
+even_square = {i: i*i for i in range(1, 11) if i % 2 == 0}
+print(even_square)
+
+
+
+lambda function in Python : A lambda function is a small, anonymous function (function without a name).
+
+It can have any number of arguments
+But it can have only one expression
+It returns the result automatically
+
+Syntax : lambda arguments : expression
+
+
+Normal function :
+
+def add(a, b):
+    return a + b
+
+print(add(3, 4))
+
+
+Using lambda :
+
+add = lambda a, b: a + b
+print(add(3, 4))
+
+
+Check even or odd :
+
+check = lambda n: "Even" if n % 2 == 0 else "Odd"
+print(check(7))
+
+Ladder if-else using lambda :
+
+check = lambda n: (
+    "Positive" if n > 0 else
+    "Negative" if n < 0 else
+    "Zero"
+)
+
+print(check(10))
+print(check(-5))
+print(check(0))
+
+
+Login status :
+
+login = lambda user, pwd: (
+    "Admin Login" if user == "admin" and pwd == "007" else
+    "User Login" if user == "user" and pwd == "xyz" else
+    "Invalid Login"
+)
+
+print(login("admin", "123"))
+
+
+
+1) Lambda with map() : Used to apply a function to each element of a list.
+
+nums = [1, 2, 3, 4]
+result = list(map(lambda x: x * 2, nums))
+print(result)
+
+
+2) Lambda with filter() : Used to filter elements based on condition.
+
+nums = [1, 2, 3, 4, 5, 6]
+even = list(filter(lambda x: x % 2 == 0, nums))
+print(even)
+
+
+3) Lambda with reduce() : Used to reduce list to single value
+
+from functools import reduce
+
+nums = [1, 2, 3, 4]
+sum_all = reduce(lambda a, b: a + b, nums)
+print(sum_all)
+
+
+Key Points :
+
+Lambda is one-line function
+No return keyword
+Used for short, simple logic
+Mostly used with map(), filter(), reduce()
+Not good for complex logic
+
+
+
+What is the math module?
+
+The math module in Python provides built-in mathematical functions for:
+
+Square roots
+Powers
+Trigonometry
+Logarithms
+Rounding
+Constants like π and e
+
+It works with numbers, not strings or lists.
+
+
+-> import math
+
+1) Important constants :
+
+math.pi     # 3.141592653589793
+math.e      # 2.718281828459045
+
+
+2) Power & root functions :
+
+print(math.sqrt(25))   # 5.0
+
+print(math.pow(2, 3))  # 8.0
+
+
+3) Rounding functions :
+
+math.ceil(4.2)    # 5
+math.floor(4.9)   # 4
+math.trunc(4.9)   # 4
+
+4) GCD & factorial :
+
+math.gcd(12, 18)     # 6
+math.factorial(5)   # 120
+
+5) Absolute & remainder :
+
+math.fabs(-5.4)     # 5.4
+math.fmod(10, 3)    # 1.0
+
+6) Logarithmic functions :
+
+math.log(10)      # Natural log
+math.log10(100)   # Base 10 log
+math.log2(8)      # Base 2 log
+
+
+
+-> Random Module in Python
+
+-> import random
+
+
+1) random.random() : Generates a float number between 0.0 and 1.0
+
+print(random.random())
+
+
+2) random.randint(a, b) : Generates a random integer between a and b (inclusive)
+
+print(random.randint(1, 6))
+
+
+3) random.randrange(start, stop, step) : Works like range() but returns one random value
+
+print(random.randrange(1, 10))
+
+print(random.randrange(0, 10, 2))
+
+
+4) random.choice() : Selects one random element from a list
+
+colors = ["Red", "Green", "Blue"]
+print(random.choice(colors))
+
+
+5) random.choices() : Selects multiple elements (repetition allowed)
+
+colors = ["Red", "Green", "Blue"]
+print(random.choices(colors, k=3))
+
+
+6) random.sample() : Selects multiple UNIQUE elements (no repetition)
+
+numbers = [1, 2, 3, 4, 5]
+print(random.sample(numbers, 3))
+
+
+7) random.shuffle() : Randomly changes the order of list elements
+
+nums = [1, 2, 3, 4, 5]
+random.shuffle(nums)
+print(nums)
+
+
+8) random.uniform(a, b) : Generates a random float number between a and b
+
+print(random.uniform(1.5, 5.5))
+
+
+
+String Module in Python :
+
+The string module provides predefined string constants and some helpful utilities to work with text easily.
+
+It mainly contains:
+
+Alphabets
+Digits
+Special characters
+Whitespace characters
+
+
+-> import string
+
+String constants :
+
+1) string.ascii_letters : All uppercase + lowercase letters
+
+print(string.ascii_letters)
+
+2) string.ascii_lowercase : All lowercase letters
+
+print(string.ascii_lowercase)
+
+3) string.ascii_uppercase : All uppercase letters
+
+print(string.ascii_uppercase)
+
+4) string.digits : Digits from 0 to 9
+
+print(string.digits)
+
+5) string.hexdigits : Hexadecimal digits 
+
+print(string.hexdigits)
+
+6) string.octdigits : Octal digits (0–7)
+
+print(string.octdigits)
+
+7) string.punctuation : All special characters
+
+print(string.punctuation)
+
+8) string.whitespace : Space, tab, newline, etc.
+
+print(string.whitespace)
+
+
+
+Check digits in a string :
+
+import string
+
+s = "Raju123"
+
+for ch in s:
+    if ch in string.digits:
+        print(ch, "is digit")
+
+
+Count alphabets in a string :
+
+import string
+
+text = "Hello123"
+
+count = 0
+for ch in text:
+    if ch in string.ascii_letters:
+        count += 1
+
+print("Alphabets:", count)
+
+
+
+Random Password Generator :
+
+import random
+import string
+
+chars = string.ascii_letters + string.digits
+password = ""
+
+for i in range(6):
+    password += random.choice(chars)
+
+print("Password:", password)
+
+
+
+
+Date Module in Python 
+
+1) Import datetime
+
+import datetime
+
+
+2) Get Current Date
+
+today = datetime.date.today()
+print(today)
+
+
+3) Get Current Date and Time
+
+now = datetime.datetime.now()
+print(now)
+
+
+4) Create Your Own Date
+
+d = datetime.date(2026, 2, 8)
+print(d)
+
+
+5) Get Day, Month, Year
+
+today = datetime.date.today()
+
+print("Year:", today.year)
+print("Month:", today.month)
+print("Day:", today.day)
+
+
+6) Format Date
+
+today = datetime.date.today()
+print(today.strftime("%d-%m-%Y"))
+
+Common formats:
+
+%d  → Day (01–31)
+%m  → Month (01–12)
+%Y  → Full Year (2026)
+%y  → Short Year (26)
+
+%A  → Full Day name (Sunday)
+%a  → Short Day name (Sun)
+
+%B  → Full Month name (February)
+%b  → Short Month name (Feb)
+
+%H  → Hour (00–23)  [24-hour format]
+%I  → Hour (01–12)  [12-hour format]
+
+%p  → AM/PM
+
+%M  → Minutes (00–59)
+%S  → Seconds (00–59)
+
+%f  → Microseconds (000000–999999)
+
+%j  → Day number of year (001–366)
+
+%U  → Week number of year (Sunday as first day)
+%W  → Week number of year (Monday as first day)
+
+%c  → Full date and time
+%x  → Date only
+%X  → Time only
+
+
+
+7) Add Days to Date
+
+today = datetime.date.today()
+new_date = today + datetime.timedelta(days=5)
+
+print(new_date)
+
+
+8) Find Difference Between Two Dates
+
+d1 = datetime.date(2026, 2, 8)
+d2 = datetime.date(2026, 2, 1)
+
+diff = d1 - d2
+print(diff.days)
+
+
+9) Get Only Current Time
+
+time_now = datetime.datetime.now().time()
+print(time_now)
+
+
+10) Get Hour, Minute, Second
+
+now = datetime.datetime.now()
+
+print("Hour:", now.hour)
+print("Minute:", now.minute)
+print("Second:", now.second)
+
+
+11) Convert String to Date (strptime)
+
+date_string = "08-02-2026"
+date_obj = datetime.datetime.strptime(date_string, "%d-%m-%Y")
+
+print(date_obj)
+
+
+12) Convert Date to String (strftime)
+
+today = datetime.date.today()
+s = today.strftime("%d/%m/%Y")
+
+print(s)
+
+
+
+
+Task :
+
+1) Calculate Days Left for New Year :
+
+import datetime
+
+today = datetime.date.today()
+next_year = today.year + 1
+
+new_year = datetime.date(next_year, 1, 1)
+days_left = (new_year - today).days
+
+print("Days left for New Year:", days_left)
+
+
+2) Input Birth Date and Find Exact Age :
+
+import datetime
+
+year = int(input("Enter birth year: "))
+month = int(input("Enter birth month: "))
+day = int(input("Enter birth day: "))
+
+birth_date = datetime.date(year, month, day)
+today = datetime.date.today()
+
+age = today.year - birth_date.year
+
+# Adjust if birthday not reached this year
+if (today.month, today.day) < (birth_date.month, birth_date.day):
+    age -= 1
+
+print("Your age is:", age)
